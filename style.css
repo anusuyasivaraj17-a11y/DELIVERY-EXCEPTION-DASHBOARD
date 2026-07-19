@@ -1,0 +1,115 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+  margin: 20px;
+}
+
+h1 {
+  color: #004080;
+}
+
+form, #filters, #counters, #search, #statusBar, #quickFilters {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+label, fieldset {
+  display: block;
+  margin: 10px 0;
+}
+
+button {
+  background: #004080;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  background: #0066cc;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+tr.resolved {
+  background: #d4edda;
+  color: #155724;
+}
+
+tr.high-priority {
+  background: #fff3cd;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.filter-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-right: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.filter-btn:hover {
+  background: #0056b3;
+}
+
+.progress {
+  display: flex;
+  width: 100%;
+  height: 25px;
+  background: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+}
+
+.bar.open {
+  background: #ff4d4d;
+}
+
+.bar.resolved {
+  background: #28a745;
+}
+
+/* Priority colors */
+.priority.high {
+  color: red;
+  font-weight: bold;
+}
+
+.priority.medium {
+  color: orange;
+}
+
+.priority.low {
+  color: green;
+}
+

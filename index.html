@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Delivery Exception Management Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Delivery Exception Management Dashboard</h1>
+
+  <!-- Exception Form -->
+  <form id="exception-form">
+    <label>Delivery ID: <input type="text" id="deliveryId" required></label>
+    <label>Customer Name: <input type="text" id="customerName" required></label>
+    <label>Issue Type:
+      <select id="issueType" required>
+        <option value="">Select...</option>
+        <option>Address Not Found</option>
+        <option>Customer Not Available</option>
+        <option>Payment Issue</option>
+        <option>Package Damaged</option>
+      </select>
+    </label>
+    <fieldset>
+      <legend>Priority:</legend>
+      <label><input type="radio" name="priority" value="Low" required> Low</label>
+      <label><input type="radio" name="priority" value="Medium"> Medium</label>
+      <label><input type="radio" name="priority" value="High"> High</label>
+    </fieldset>
+    <label>Notes: <textarea id="notes"></textarea></label>
+    <button type="submit">Submit</button>
+  </form>
+
+  <!-- Filters -->
+  <section id="filters">
+    <label>Issue Type:
+      <select id="filterType">
+        <option value="all">All</option>
+        <option>Address Not Found</option>
+        <option>Customer Not Available</option>
+        <option>Payment Issue</option>
+        <option>Package Damaged</option>
+      </select>
+    </label>
+    <label>Status:
+      <select id="filterStatus">
+        <option value="all">All</option>
+        <option>Open</option>
+        <option>Resolved</option>
+      </select>
+    </label>
+  </section>
+
+  <!-- Counters -->
+  <section id="counters">
+    <p>Total Issues: <span id="totalCount">0</span></p>
+    <p>Open Issues: <span id="openCount">0</span></p>
+    <p>Resolved Issues: <span id="resolvedCount">0</span></p>
+  </section>
+
+  <!-- Search -->
+  <section id="search">
+    <input type="text" id="searchInput" placeholder="Search by Delivery ID or Customer Name">
+  </section>
+
+  <!-- Status Bar -->
+  <section id="statusBar">
+    <div class="progress">
+      <div id="openBar" class="bar open"></div>
+      <div id="resolvedBar" class="bar resolved"></div>
+    </div>
+  </section>
+
+  <!-- Quick Filters -->
+  <section id="quickFilters">
+    <button class="filter-btn" data-status="All">Show All</button>
+    <button class="filter-btn" data-status="Open">Show Open</button>
+    <button class="filter-btn" data-status="Resolved">Show Resolved</button>
+  </section>
+
+  <!-- Exceptions Table -->
+  <table id="exceptionsTable">
+    <thead>
+      <tr>
+        <th>Delivery ID</th>
+        <th>Customer Name</th>
+        <th>Issue Type</th>
+        <th>Priority</th>
+        <th>Status</th>
+        <th>Timestamp</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
